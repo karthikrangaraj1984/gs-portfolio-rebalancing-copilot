@@ -1,0 +1,9 @@
+date,account_id,ticker,action,shares,price,amount,realized_gain,note
+2026-11-02,H102-ROTH,EMKX,auto_invest,23,45.42,1044.66,,Created lot H102-ROTH-05
+2026-11-20,H106-IRA,,withdrawal,,,30000,,Part of the 2026 RMD
+2026-12-01,H102-ROTH,EMKX,auto_invest,23,44.54,1024.42,,Created lot H102-ROTH-06
+2026-12-02,H107-TAX,IDVA,buy,5012,41.9,210002.8,,Created lot H107-TAX-05
+2026-12-02,H107-TAX,IDVX,sell,3690,56.9,209961,-6400,Tax-loss harvest; proceeds bought IDVA
+2026-12-07,H102-TAX,EMKX,dividend_reinvest,48,44.54,2137.92,,Created lot H102-TAX-08
+2026-12-07,H102-TAX,EMKX,dividend,,,2100,,"EMKX dividend, reinvested"
+2026-12-14,H104-TAX,,deposit,,,250000,,"Year-end bonus, wired in"

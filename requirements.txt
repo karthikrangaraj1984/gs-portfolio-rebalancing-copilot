@@ -1,0 +1,5 @@
+mcp>=1.2          # MCP server for Claude Desktop / Claude Code
+anthropic>=0.80   # Claude agent (Ask the copilot, python -m rebal.agent)
+pandas>=2.0
+streamlit>=1.40   # web app (app.py); brings altair for charts
+pytest>=8         # tests

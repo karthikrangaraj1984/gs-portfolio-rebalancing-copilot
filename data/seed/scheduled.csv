@@ -1,0 +1,3 @@
+date,account_id,ticker,action,amount,recurring,note
+2027-01-01,H102-ROTH,EMKX,auto_invest,1000,monthly,Automatic monthly purchase
+2026-12-22,H106-IRA,,withdrawal,48000,,Rest of the 2026 required minimum distribution

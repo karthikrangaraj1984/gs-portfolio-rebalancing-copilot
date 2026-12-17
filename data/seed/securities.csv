@@ -1,0 +1,15 @@
+ticker,name,asset_class,index_tracked,expense_ratio_pct,price,kind,role,replacement
+ULCX,US Large Cap 500 Index ETF,us_large,US Large Cap 500,0.03,612.4,etf,primary,UTMK
+ULCV,US Large Cap 500 Index Fund (second issuer),us_large,US Large Cap 500,0.04,305.1,etf,,UTMK
+UTMK,US Total Market Index ETF,us_large,US Total Market,0.03,318.75,etf,alternate,ULCX
+USCX,US Small Cap 2000 Index ETF,us_small,US Small Cap 2000,0.05,241.3,etf,primary,USCB
+USCB,US Small Cap 600 Index ETF,us_small,US Small Cap 600,0.06,118.6,etf,alternate,USCX
+IDVX,Developed Markets ex-US Index ETF,intl_dev,Developed ex-US Large/Mid,0.05,58.2,etf,primary,IDVA
+IDVA,International Developed All-Cap ETF,intl_dev,Developed ex-US All Cap,0.06,41.9,etf,alternate,IDVX
+EMKX,Emerging Markets Index ETF,emerging,Emerging Markets A,0.09,44.1,etf,primary,EMKB
+EMKB,Emerging Markets Broad ETF,emerging,Emerging Markets All Cap B,0.08,52.3,etf,alternate,EMKX
+AGGX,US Aggregate Bond Index ETF,bonds,US Aggregate Bond,0.03,98.4,etf,primary,AGGT
+AGGT,US Total Bond Market ETF,bonds,US Total Bond Market,0.04,73.2,etf,alternate,AGGX
+MUNX,National Municipal Bond ETF (federally tax-exempt),bonds,National Municipal Bond,0.05,107.8,etf,tax_exempt,AGGX
+KVRA,Kovara Systems Inc. (single stock),us_large,,,186.5,stock,,
+BLTN,Beltane Therapeutics Inc. (single stock),us_large,,,74.25,stock,,

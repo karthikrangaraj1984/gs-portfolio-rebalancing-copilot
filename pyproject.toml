@@ -1,0 +1,17 @@
+[project]
+name = "rebalancing-copilot"
+version = "0.1.0"
+description = "Portfolio rebalancing copilot: tax-aware trade proposals for wealth clients, explained by Claude and approved by an advisor (synthetic data)"
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.2", "anthropic>=0.80", "pandas>=2.0", "streamlit>=1.40"]
+
+[project.scripts]
+rebal = "rebal.cli:main"
+rebal-server = "rebal.server:main"
+rebal-agent = "rebal.agent:main"
+
+[tool.setuptools]
+packages = ["rebal"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

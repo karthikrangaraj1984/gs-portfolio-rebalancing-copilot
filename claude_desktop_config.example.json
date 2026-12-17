@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "rebalancing-copilot": {
+      "command": "C:/path/to/gs-rebalancing-copilot/.venv/Scripts/python.exe",
+      "args": ["-m", "rebal.server"],
+      "cwd": "C:/path/to/gs-rebalancing-copilot",
+      "env": { "REBAL_DB": "C:/path/to/gs-rebalancing-copilot/data/proposals.sqlite" }
+    }
+  }
+}

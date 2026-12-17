@@ -1,0 +1,14 @@
+account_id,household_id,name,type,owner,cash
+H101-TAX,H-101,Joint brokerage,taxable,Tom & Ruth Hartley,32000
+H101-IRA,H-101,Tom's IRA,ira,Tom Hartley,18000
+H102-TAX,H-102,Joint brokerage,taxable,Luis & Ana Moreno,25000
+H102-ROTH,H-102,Ana's Roth IRA,roth,Ana Moreno,3000
+H103-TAX,H-103,Individual brokerage,taxable,Grace Chen,22000
+H103-IRA,H-103,Rollover IRA,ira,Grace Chen,18000
+H104-TAX,H-104,Individual brokerage,taxable,Jordan Brooks,264000
+H105-TAX,H-105,Individual brokerage,taxable,Helen Whitaker,40000
+H105-IRA,H-105,IRA,ira,Helen Whitaker,10000
+H106-IRA,H-106,IRA,ira,Samuel Okafor,6000
+H106-TAX,H-106,Individual brokerage,taxable,Samuel Okafor,20000
+H107-TAX,H-107,Individual brokerage,taxable,Erik Lindqvist,26000
+H108-TAX,H-108,Individual brokerage,taxable,Maya Reyes,8000
