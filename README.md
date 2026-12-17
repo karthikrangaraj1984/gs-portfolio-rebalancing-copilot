@@ -11,6 +11,17 @@ A working demo of an AI copilot for wealth advisors. A deterministic engine find
 | **MCP server** (`python -m rebal.server`) | The same tools in Claude Desktop or Claude Code. Proposals it saves appear on the web app's Approvals page |
 | **CLI** (`python -m rebal.cli`) | The engine and the approval workflow without Claude |
 
+## Demo video
+
+[**Watch the 4½-minute demo**](docs/demo.mp4) ([subtitles](docs/demo.srt)). It covers the workflow, the engine's rules, four households, a live Claude chat on a tax-loss harvest with wash-sale traps, and the approval step with client consent and a supervising principal.
+
+## Architecture
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/architecture-dark.png">
+  <img alt="Architecture: synthetic client book, tax-aware engine, shared tool layer, front ends (Claude agent, Streamlit app, MCP server), proposals and audit trail, and the named advisor who approves" src="docs/architecture.png">
+</picture>
+
 ## Why an agent, and not just an optimizer
 
 The arithmetic of rebalancing is easy; the judgment around it is not. Is the drift big enough to act on? Is it worth paying short-term tax now or waiting three weeks? Will a dividend reinvestment or a spouse's monthly Roth purchase wash the loss we are about to harvest? Can the trade be done in the IRA instead? How do you explain all of that to a client in four sentences?
@@ -125,4 +136,5 @@ rebal/agent.py       Claude agent loop (Messages API, manual tool loop)
 rebal/server.py      MCP server
 rebal/cli.py         command line
 app.py               Streamlit app
+docs/                architecture diagram and demo video
 ```

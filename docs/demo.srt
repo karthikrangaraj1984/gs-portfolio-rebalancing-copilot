@@ -1,0 +1,312 @@
+1
+00:00:00,400 --> 00:00:03,047
+This is a portfolio rebalancing copilot:
+
+2
+00:00:03,047 --> 00:00:08,793
+an AI assistant that helps a wealth advisor bring client portfolios back to their target
+
+3
+00:00:08,793 --> 00:00:10,601
+mix at the lowest tax cost.
+
+4
+00:00:10,601 --> 00:00:16,282
+It's an independent demo, and every client, account, fund and price in it is synthetic.
+
+5
+00:00:17,282 --> 00:00:18,779
+Here's the workflow.
+
+6
+00:00:18,779 --> 00:00:24,123
+Each household has accounts, tax lots, recent trades, scheduled cash flows
+
+7
+00:00:24,123 --> 00:00:25,976
+and an investment policy.
+
+8
+00:00:25,976 --> 00:00:30,037
+A drift check compares each asset class with its target.
+
+9
+00:00:30,037 --> 00:00:35,025
+A deterministic engine proposes the trades and computes every number:
+
+10
+00:00:35,025 --> 00:00:38,089
+lots, gains, wash sales and estimated tax.
+
+11
+00:00:38,089 --> 00:00:43,077
+Claude reviews the plan, compares options and writes the explanation.
+
+12
+00:00:43,077 --> 00:00:45,144
+A named advisor approves it.
+
+13
+00:00:45,144 --> 00:00:49,419
+Claude has no tool to approve a proposal or place an order.
+
+14
+00:00:50,419 --> 00:00:53,581
+The engine follows the rules a careful advisor would.
+
+15
+00:00:53,581 --> 00:00:56,274
+Trade in the IRA first, where there's no tax.
+
+16
+00:00:56,274 --> 00:00:59,788
+Harvest losses by switching to a fund on a different index,
+
+17
+00:00:59,788 --> 00:01:02,130
+and check every account for wash sales.
+
+18
+00:01:02,130 --> 00:01:07,107
+Sell long-term, high-basis lots first, and wait if a lot is about to turn long-term.
+
+19
+00:01:07,107 --> 00:01:10,386
+Respect the client's gains budget and restricted stock.
+
+20
+00:01:10,386 --> 00:01:13,314
+And if everything is inside its band, do nothing.
+
+21
+00:01:14,314 --> 00:01:15,363
+Here's the book:
+
+22
+00:01:15,363 --> 00:01:20,733
+eight households, twelve and a half million dollars, priced two weeks before year end.
+
+23
+00:01:20,733 --> 00:01:23,820
+Seven have drifted outside their tolerance bands.
+
+24
+00:01:23,820 --> 00:01:26,474
+The flags show what makes each one tricky:
+
+25
+00:01:26,474 --> 00:01:31,536
+losses to harvest, a withdrawal due, a concentrated stock, a restricted security,
+
+26
+00:01:31,536 --> 00:01:34,190
+or a client who must agree to every trade.
+
+27
+00:01:35,190 --> 00:01:36,496
+Take the Hartleys.
+
+28
+00:01:36,496 --> 00:01:42,889
+US stocks rallied, so large cap is nine points over target and bonds are eight points under.
+
+29
+00:01:42,889 --> 00:01:46,395
+The chart shows each asset class against its band:
+
+30
+00:01:46,395 --> 00:01:49,214
+orange is today, blue is after the plan.
+
+31
+00:01:49,214 --> 00:01:54,507
+The engine makes every trade inside Tom's IRA, so the estimated tax is zero.
+
+32
+00:01:54,507 --> 00:01:56,088
+That's asset location.
+
+33
+00:01:57,088 --> 00:02:00,793
+Maya Reyes is five and a half points overweight in small caps,
+
+34
+00:02:00,793 --> 00:02:03,733
+but every lot was bought on the fifth of January.
+
+35
+00:02:03,733 --> 00:02:06,909
+They turn long-term on the sixth, in twenty-one days.
+
+36
+00:02:06,909 --> 00:02:09,143
+So the engine proposes no trades yet:
+
+37
+00:02:09,143 --> 00:02:12,084
+waiting saves about twenty-three hundred dollars.
+
+38
+00:02:12,084 --> 00:02:14,847
+Switch off the wait, and you see the trim now,
+
+39
+00:02:14,847 --> 00:02:17,847
+with forty-four hundred dollars of short-term tax.
+
+40
+00:02:18,847 --> 00:02:24,649
+Helen Whitaker holds a third of her wealth in one stock, with a twenty-two dollar cost basis.
+
+41
+00:02:24,649 --> 00:02:29,525
+Her policy caps realized gains at a hundred and fifty thousand dollars a year,
+
+42
+00:02:29,525 --> 00:02:31,254
+and sixty thousand is used.
+
+43
+00:02:31,254 --> 00:02:33,353
+The engine rebalances in her IRA,
+
+44
+00:02:33,353 --> 00:02:37,674
+then sells the highest-basis lot of the stock only up to that budget.
+
+45
+00:02:37,674 --> 00:02:42,550
+For Erik Lindqvist, a company director, it never touches his restricted stock,
+
+46
+00:02:42,550 --> 00:02:45,266
+and it buys a different international fund,
+
+47
+00:02:45,266 --> 00:02:48,661
+because he sold the usual one at a loss two weeks ago.
+
+48
+00:02:49,661 --> 00:02:53,887
+Ask the copilot is Claude, with the same tools as the MCP server.
+
+49
+00:02:53,887 --> 00:02:54,912
+A live request:
+
+50
+00:02:54,912 --> 00:02:57,793
+the Morenos have losses in emerging markets.
+
+51
+00:02:57,793 --> 00:03:01,443
+Harvest them without a wash sale and prepare a proposal.
+
+52
+00:03:01,443 --> 00:03:06,630
+Claude checks the household, the tax lots, recent trades and wash-sale exposure,
+
+53
+00:03:06,630 --> 00:03:07,975
+and runs the engine.
+
+54
+00:03:07,975 --> 00:03:09,384
+Its answer is candid:
+
+55
+00:03:09,384 --> 00:03:11,625
+the harvest isn't fully wash-free.
+
+56
+00:03:11,625 --> 00:03:15,531
+Ana's Roth IRA bought the same fund on the first of December
+
+57
+00:03:15,531 --> 00:03:18,284
+and buys it again on the first of January,
+
+58
+00:03:18,284 --> 00:03:21,806
+and a loss washed by an IRA purchase is lost for good.
+
+59
+00:03:21,806 --> 00:03:25,584
+It sells the reinvested-dividend shares in the same trade,
+
+60
+00:03:25,584 --> 00:03:31,283
+switches to a fund on a different index, and saves a proposal limited to what was asked.
+
+61
+00:03:31,283 --> 00:03:36,854
+It flags that two classes are still outside their bands and offers the full rebalance.
+
+62
+00:03:36,854 --> 00:03:39,352
+Show working lists all ten tool calls.
+
+63
+00:03:40,352 --> 00:03:44,195
+On the Approvals page, Marcus Bell approves the Moreno proposal,
+
+64
+00:03:44,195 --> 00:03:47,032
+and the orders are staged for the trading desk.
+
+65
+00:03:47,032 --> 00:03:49,634
+Nothing is sent to a market from this demo.
+
+66
+00:03:49,634 --> 00:03:51,880
+Helen Whitaker's proposal needs more.
+
+67
+00:03:51,880 --> 00:03:56,492
+Her account is non-discretionary, so approval without her consent is refused.
+
+68
+00:03:56,492 --> 00:04:00,039
+With consent recorded, it moves to a supervising principal,
+
+69
+00:04:00,039 --> 00:04:03,764
+because the estimated tax is over twenty-five thousand dollars
+
+70
+00:04:03,764 --> 00:04:05,833
+and it sells a concentrated stock.
+
+71
+00:04:05,833 --> 00:04:08,730
+Another advisor can't give that second approval.
+
+72
+00:04:08,730 --> 00:04:11,095
+Elena Ruiz, the principal, approves it.
+
+73
+00:04:12,095 --> 00:04:17,017
+The audit trail records every draft, submission and decision, with who made it,
+
+74
+00:04:17,017 --> 00:04:19,293
+and the orders each approval staged.
+
+75
+00:04:20,293 --> 00:04:22,571
+The engine is deterministic Python,
+
+76
+00:04:22,571 --> 00:04:26,115
+the same tools run as an MCP server for Claude Desktop,
+
+77
+00:04:26,115 --> 00:04:29,152
+and the decision always stays with the advisor.
+
+78
+00:04:29,152 --> 00:04:31,810
+That's the portfolio rebalancing copilot.
+
